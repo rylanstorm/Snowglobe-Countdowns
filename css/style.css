@@ -22,21 +22,24 @@ body {
 
 #countdownHead {
     font-size: 3.5em;
-    margin: 30px 0;
-    padding-bottom: 30px;
+    margin: 40px 0;
 }
 
 #countdownRow {
     font-size: 1.5em;
-    height: 500px;
+    height: 550px;
     background-image: url(../image/landscape.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center bottom;
 }
 
-#countdownTimer {
-    background-color: #ffffff;
+div#factRow {
+    height: 500px;
+}
+
+[id^="par"] {
+    line-height: 30px;
 }
 
 div#heading {
@@ -48,16 +51,92 @@ img#logo {
     width: 500px;
 }
 
-.dropdown-menu {
-    background-color: #6da9e4;
-    color: rgb(0, 0, 0);
-    font-size: 20px;
+img#factimg {
+    width: 500px;
+    margin-left: 80px;
 }
 
-/* [class^="col"] {
+#countdownTimer {
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 25px;
+    border-radius: 50px;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: -40px;
+}
+
+[class^="col"] {
     outline: 1px solid black;
 }
 
 [class^="row"] {
     outline: 1px solid rgb(255, 0, 0);
-} */
+}
+
+@media (max-width: 1500px) {
+    #countdownRow {
+        font-size: 1.7em;
+        height: 500px;
+    }
+}
+
+@media (max-width: 1260px) {
+    #countdownHead {
+        font-size: 2.5em;
+    }
+
+    #countdownRow {
+        font-size: 1.2em;
+    }
+
+    body {
+        width: 85%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 960px) {
+    img#logo {
+        width: 350px;
+    }
+    
+    body {
+        width:90%
+    }
+}
+
+@media (min-width: 466px) and (max-width: 767px){
+    #countdownRow {
+        font-size: 1em;
+    }
+
+    #countdownHead {
+        font-size: 2em;
+        margin: 20px 0;
+    }
+
+    img#logo {
+        width: 100px;
+    }
+
+    body {
+        width:95%
+    }
+}
+
+@media (max-width: 465px){
+    img#logo {
+        width: 100px;
+    }
+
+    body {
+        width:100%
+    }
+}
+
+@media (max-width: 400px){
+    #countdownRow {
+        font-size: .8em;
+    }
+}

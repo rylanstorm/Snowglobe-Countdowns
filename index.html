@@ -10,12 +10,16 @@
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
         <link href="./css/reset.css" rel="stylesheet">
         <link href="./css/style.css" rel="stylesheet">
+        <script src="./js/count.js" defer></script>
     </head>
     <body>
         <header>
             <div id="heading" class="row g-0 justify-content-center">
                 <div class="col-12 justify-content-center">
-                    <img class="position-relative " src="./image/snowlogo.png" alt="" id="logo"/>
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="./image/snowlogosmall.png">
+                        <img id="logo" src="./image/snowlogo.png" alt="Snowglobe Countdowns">
+                    </picture>
                 </div>
             </div>
         </header>
@@ -25,24 +29,37 @@
             </div>
         </div>
         <div class="row g-0 align-items-center justify-content-center"  id="countdownRow">
-            <div class="col">
+            <div class="col-md-8 col-sm-10">
                 <div class="row g-0 align-items-center justify-content-center" id="countdownTimer">
-                    <div class="col-2 justify-content-center">
+                    <div class="col-3 justify-content-center">
                         <div id="days" class="text-center">DD<br />days</div>
                     </div>
-                    <div class="col-2 justify-content-center">
+                    <div class="col-3 justify-content-center">
                         <div id="hours" class="text-center">HH<br />hours</div>
                     </div>
-                    <div class="col-2 justify-content-center">
+                    <div class="col-3 justify-content-center">
                         <div id="minutes" class="text-center">MM<br />minutes</div>
                     </div>
-                    <div class="col-2 justify-content-center">
+                    <div class="col-3 justify-content-center">
                         <div id="seconds" class="text-center">SS<br />seconds</div>
                     </div>
                 </div> 
             </div>
         </div>
-        <script src="./js/countdown.js" defer></script>
+        <div id="factRow" class="row g-0 align-items-center justify-content-center">
+            <h1>Fun Christmas Facts</h1>
+            <div id="par1" class="col">
+                <p>1. It can take almost 15 years for the average Christmas tree to reach selling height.
+        <br/> <br/> 2. The first Christmas card was sent in 1843 by an English politician Sir Henry Cole, starting the tradition.
+        <br/> <br/> 3. The highest grossing holiday movie of all time is Home Alone.
+        <br/> <br/> 4. The Night Before Christmas is actually called "A Visit from St. Nicholas" and was published in 1823 by Clement Clarke Moore
+        <br/> <br/> 5. The modern version of the Christmas tree began in Germany in the 1500's.
+                </p>
+            </div>
+            <div id="fact" class="col">
+                <img id="factimg" src="./image/chirstmashouse.jpg" src="chirstmas trees in a home">
+            </div>
+        </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     </body>
 </html>
