@@ -38,8 +38,19 @@ div#factRow {
     height: 500px;
 }
 
-[id^="par"] {
+div#histRow {
+    text-align: right;
+    height: 500px;
+}
+
+#par1 {
     line-height: 30px;
+    padding-left: 20px;
+}
+
+#par2 {
+    line-height: 40px;
+    padding-right: 20px;
 }
 
 div#heading {
@@ -52,8 +63,13 @@ img#logo {
 }
 
 img#factimg {
+    display: block;
     width: 500px;
-    margin-left: 80px;
+}
+
+img#histImg {
+    display: block;
+    width: 500px;
 }
 
 #countdownTimer {
@@ -67,6 +83,16 @@ h1 {
     margin-bottom: -40px;
 }
 
+h1#hi {
+    padding: 20px 20px;
+}
+
+footer {
+    background-color: #235789;
+    color: #FFFCF9;
+    text-align: center;
+    padding: 10px 0px;
+}
 [class^="col"] {
     outline: 1px solid black;
 }
@@ -80,9 +106,13 @@ h1 {
         font-size: 1.7em;
         height: 500px;
     }
+    div#par1{
+        font-size: .9em;
+        line-height: 28px;
+    }
 }
 
-@media (max-width: 1260px) {
+@media (max-width: 1266px) {
     #countdownHead {
         font-size: 2.5em;
     }
@@ -93,6 +123,29 @@ h1 {
 
     body {
         width: 85%;
+    }
+
+    div#par1{
+        font-size: .8em;
+        line-height: 28px;
+    }
+
+    div#par2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    h1#hi {
+    text-align: center;
+    margin-bottom: 0px;
+    }
+
+    div#factRow {
+        height: 800px;
+    }
+
+    div#histRow {
+        height: 800px;
     }
 }
 
@@ -123,6 +176,30 @@ h1 {
     body {
         width:95%
     }
+
+    div#factRow {
+        height: 850px;
+    }
+
+    div#histRow {
+        height: 850px;
+    }
+
+    img#factimg {
+        width: 430px;
+    }
+
+    img#histImg {
+        width: 430px;
+    }
+
+    div#par2 {
+        font-size: .9em;
+    }
+    
+    footer {
+        font-size: .88em;
+    }
 }
 
 @media (max-width: 465px){
@@ -133,10 +210,53 @@ h1 {
     body {
         width:100%
     }
+
+    img#factimg {
+        width: 380px;
+    }
+
+    img#histImg {
+        width: 380px;
+    }
+
+    div#factRow {
+        height: 900px;
+    }
+
+    div#histRow {
+        height: 900px;
+    }
+    div#par2 {
+        font-size: .9em;
+    }
+
+    footer {
+        font-size: .75em;
+    }
 }
 
 @media (max-width: 400px){
     #countdownRow {
         font-size: .8em;
+    }
+
+    img#factimg {
+        width: 0px;
+    }
+
+    img#histImg {
+        width: 0px;
+    }
+
+    div#factRow {
+        height: 620px;
+    }
+
+    div#histRow {
+        height: 620px;
+    }
+
+    footer {
+        font-size: .65em;
     }
 }

@@ -2,11 +2,8 @@
 
 christmasCount();
 setInterval(christmasCount, 1000);
-
 function christmasCount() {
     var today = new Date();
-    var localDate = today.toLocaleDateString;
-    var localTime = today.toLocaleTimeString;
     var xmasDay = toChristmas(today);
     xmasDay.setHours(0);
     var days = (xmasDay - today) / (1000*60*60*24);
@@ -17,6 +14,11 @@ function christmasCount() {
    document.getElementById("hours").innerHTML = Math.floor(hrs) + "<br /> hours";
    document.getElementById("minutes").innerHTML = Math.floor(mins) + "<br /> minutes";
    document.getElementById("seconds").innerHTML = Math.floor(secs) + "<br /> seconds";
+   if (today.getMonth() === 11 && today.getDate() === 25) {
+        document.getElementById("countH2").textContent = "Merry Christmas!";
+   } else {
+    document.getElementById("countH2").textContent = "Countdown to Christmas";
+   }
 }
 
 function toChristmas(currentDay) {
