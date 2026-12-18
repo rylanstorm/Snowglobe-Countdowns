@@ -20,6 +20,10 @@ body {
     font-family: 'Alata', sans-serif;
 }
 
+img#logo {
+    width: 500px;
+}
+
 #countdownHead {
     font-size: 3.5em;
     margin: 40px 0;
@@ -58,9 +62,7 @@ div#heading {
     padding: 30px;
 }
 
-img#logo {
-    width: 500px;
-}
+
 
 img#factimg {
     display: block;
@@ -93,13 +95,14 @@ footer {
     text-align: center;
     padding: 10px 0px;
 }
-[class^="col"] {
+
+/* [class^="col"] {
     outline: 1px solid black;
 }
 
 [class^="row"] {
     outline: 1px solid rgb(255, 0, 0);
-}
+} */
 
 @media (max-width: 1500px) {
     #countdownRow {
